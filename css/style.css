@@ -1,0 +1,112 @@
+*
+{
+     font-family: "Arial", sans-serif;
+    scroll-behavior: smooth;
+}
+
+
+ /* Navbar hover effect */
+ .navbar-dark .navbar-nav .nav-link 
+ {
+    font-size:20px;
+    margin-left:20px;
+ }
+.navbar-dark .navbar-nav .nav-link 
+{
+    transition: 0.3s ease;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover
+{
+    color: brown!important;
+}
+
+/* Home Section */
+
+#home 
+{
+    background: url('../images/R.webp');
+    background-size:cover;
+    height:100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+#home h1
+{
+    font-size: 4rem;
+}
+
+
+.btn
+{
+    display: inline-block;
+    padding: 10px 30px;
+    margin-top: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-decoration: none;
+    transition: 0.5s;
+    
+}
+.btn:hover
+{
+    letter-spacing: 6px;
+    background-color:brown!important;
+}
+/* About Section */
+.title
+{
+    margin:4rem;
+    font-size: 35px;
+    font-weight: 300;
+}
+.title span
+{
+    color:#000;
+    font-size: 45px;
+}
+
+
+/* Menu Section */
+
+/* Menu Images */
+.menu-card img, .chef-card img 
+{
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+.card img
+{
+    transition: 0.5s;
+}
+.card img:hover
+{
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+/* Footer */
+footer 
+{
+     background: #222;
+    color: white;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 40px;
+}
+
+.copyright a
+{
+    color:brown;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
